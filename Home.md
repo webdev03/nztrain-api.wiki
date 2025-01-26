@@ -13,4 +13,6 @@ const client = await NZTrain.init({
   username: "Admin", // Change this to your real username!
   password: process.env.NZTRAIN_PASSWORD // Use an environment variable for better security!
 });
+
+// Do further operations here with the `client`
 ```
